@@ -1,6 +1,3 @@
-# FOCUS
-A Java-based desktop productivity application featuring a live clock, stopwatch, customizable focus timer, and session tracking to help users manage time effectively.
-
 # FOCUS – Productivity Manager
 
 **FOCUS** is a simple Java-based desktop application designed to help users manage their time, stay focused, and improve productivity.
